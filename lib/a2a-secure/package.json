@@ -10,7 +10,7 @@
     "dev": "tsc --watch"
   },
   "dependencies": {
-    "jose": "^6.2.0"
+    "jose": "^6.2.9"
   },
   "devDependencies": {
     "typescript": "^5.8.0",
